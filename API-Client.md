@@ -1,4 +1,4 @@
-The API client is a JavaScript package used to make request to the [API](https://github.com/howToCodeWell/code-quiz/wiki/API). It contains a Mock API Server that is used in testing.
+The API client is a JavaScript package used to make request to the [API](https://github.com/howToCodeWell/code-quiz/wiki/API). The API client contains a Mock API Server that is used for client sided testing.
 
 # System requirements
 - Node
