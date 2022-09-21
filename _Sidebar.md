@@ -1,6 +1,8 @@
+* [Home](/)
+
 # Projects
 
-* [API](/)
+* [API](/API)
 * [API-Client](/)
 * [App](/)
 * [Website](/)
