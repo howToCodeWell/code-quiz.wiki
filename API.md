@@ -39,3 +39,9 @@ docker-compose exec api bin/console doctrine:fixtures:load
 Make a HTTP request to the API
 
 [http://codequiz.local/api/v1](http://codequiz.local/api/v1)
+
+# Generating the OpenAPI specification
+From the `api` folder run the following to create `openapi.yaml` in the `/docs/generated` folder.  This is ignored from the code base
+```bash
+docker-compose exec api bash -c "bin/console api:openapi:export --yaml" > ../docs/generated/openapi.yaml
+```
