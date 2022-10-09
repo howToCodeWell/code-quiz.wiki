@@ -25,6 +25,16 @@ Make sure you have already generated the openapi spec file.
 yarn run generate-api 
 ```
 
+# Testing
+
+```
+yarn run lint
+```
+
+```
+yarn run test
+```
+
 # Routes
 
 - [http://localhost:3000/](http://localhost:3000/)
