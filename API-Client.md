@@ -17,8 +17,16 @@ yarn install
 yarn start
 ```
 
+3. Generate the OpenAPI TypeScript module
+Make sure you have already generated the openapi spec file. See [this guide for details](https://github.com/howToCodeWell/code-quiz/wiki/API#generating-the-openapi-specification)
+```
+yarn run generate-api 
+```
+
 # Routes
 
 - [http://localhost:3000/](http://localhost:3000/)
 - [http://localhost:3000/api/v1/quiz/](http://localhost:3000/api/v1/quiz/)
-- [http://localhost:3000/api/v1/quiz/:slug](http://localhost:3000/api/v1/quiz/javascript-quiz)
+- [http://localhost:3000/api/v1/quiz/:id](http://localhost:3000/api/v1/quiz/1)
+- [http://localhost:3000/api/v1/question](http://localhost:3000/api/v1/question)
+- [http://localhost:3000/api/v1/question/:id](http://localhost:3000/api/v1/question/1)
