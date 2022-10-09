@@ -18,7 +18,9 @@ yarn start
 ```
 
 3. Generate the OpenAPI TypeScript module
-Make sure you have already generated the openapi spec file. See [this guide for details](https://github.com/howToCodeWell/code-quiz/wiki/API#generating-the-openapi-specification)
+Make sure you have already generated the openapi spec file. 
+
+[See this guide for details](https://github.com/howToCodeWell/code-quiz/wiki/API#generating-the-openapi-specification)
 ```
 yarn run generate-api 
 ```
