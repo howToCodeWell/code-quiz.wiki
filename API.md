@@ -10,23 +10,18 @@
 git clone git@github.com:howToCodeWell/code-quiz.git
 ```
 
-2. Change directory to the `api`
+2. Spin up the containers
 
 ```bash
-cd api
+docker-compose up -d
 ```
 
-3. Run the containers
-```bash
-docker-compose up
-```
-
-4. Install database migrations
+3. Install database migrations
 ```bash
 docker-compose exec api bin/console doctrine:migration:migrate
 ```
 
-5. Load data fixtures
+4. Load data fixtures
 ```bash
 docker-compose exec api bin/console doctrine:fixtures:load
 ```
@@ -35,6 +30,7 @@ docker-compose exec api bin/console doctrine:fixtures:load
 
 ```bash
 127.0.0.1 codequiz.local
+127.0.0.1 api.codequiz.local
 ```
 Make a HTTP request to the API
 
